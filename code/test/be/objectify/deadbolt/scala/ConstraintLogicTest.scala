@@ -22,7 +22,7 @@ import be.objectify.deadbolt.scala.models.{PatternType, Subject}
 import be.objectify.deadbolt.scala.testhelpers.{SecurityPermission, SecurityRole, User}
 import org.mockito.ArgumentMatchers
 import org.mockito.Mockito._
-import org.mockito.ArgumentMatchers._
+import org.mockito.ArgumentMatchers.any
 import play.api.mvc.Request
 import play.api.test.PlaySpecification
 
