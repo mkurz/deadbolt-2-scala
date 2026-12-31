@@ -20,7 +20,7 @@ import be.objectify.deadbolt.scala.models.Subject
 import be.objectify.deadbolt.scala.testhelpers.User
 import be.objectify.deadbolt.scala.{AuthenticatedRequest, DeadboltHandler}
 import org.mockito.Mockito._
-import org.mockito.ArgumentMatchers._
+import org.mockito.ArgumentMatchers.any
 import play.api.mvc.Request
 import play.api.test.PlaySpecification
 
